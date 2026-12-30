@@ -1,4 +1,4 @@
-const root=self.registration.scope, prefix='miau-town:'+root+'@',name=prefix+'3.2.2'
+const root=self.registration.scope, prefix='miau-town:'+root+'@',name=prefix+'3.2.3'
 const url=f=>new URL(f,root).href
 const files=['index.html','mia.png','manifest.webmanifest'].map(url)
 self.addEventListener('install',e=>e.waitUntil((async()=>{
